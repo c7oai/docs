@@ -46,7 +46,7 @@ You can pass the following parameters to Bot Widget:
 | user-icon-svg         | Icon to use for messages from User                                                                  |
 | system-icon-svg       | Icon to use for system messages                                                                     |
 | always-open           | Keep bot UI always open                                                                             |
-| prefilled-form-fields | Prefilled form field values. Serialized JSON. See [Pre-filled Form Values](#pre-filled-form-values) |
+| prefilled-form-fields | Prefilled form field values. Serialized JSON. See [Pre-filled Form Values](#pre-filled-form-fields-values) |
 | suppress-startup-form | Suppresses the startup data collection form. Shown later on handoff if required. Default: `false`.  |
 
 Here is an example how to customize logo:
@@ -159,10 +159,10 @@ It would be redundant to ask user to enter this data again in the bot.
 For such situations, Bot provides possibility to specify pre-filled values for the form fields. 
 You may do so by passing values in a Bot attribute `prefilled-form-fields` or by calling method `setPrefilledFormFields`
 
-:::info
+<Info>
 When pre-filled form field values are provided, Bot will still show the form, initially filled with these values. 
 This allows user to double-check that the information is correct, and make any adjustments if necessary before submitting the form.   
-:::
+</Info>
 
 Pre-filled form fields should be an object, where keys are form field names, and values are form field values. 
 For example:
@@ -190,9 +190,9 @@ Set value of the Bot widget attribute `prefilled-form-fields` to JSON representa
 
 ```
 
-:::info
+<Info>
 The value of the attribute must be properly formatted JSON.
-:::
+</Info>
 
 
 ### Set pre-filled form fields using method call
